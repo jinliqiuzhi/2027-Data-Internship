@@ -1,8 +1,8 @@
 # 2027 数据实习岗位清单（每日更新）
 
-最近 30 天企业官网新发布的数据方向的实习岗位，共 74 个，每天自动更新。
+最近 30 天企业官网新发布的数据方向的实习岗位，共 71 个，每天自动更新。
 
-最近更新：2026-12-19（北京时间）
+最近更新：2026-12-20（北京时间）
 
 > 一份简历批量投递这些岗位：[锦鲤求职 AI 自动网申](https://jinliqiuzhi.com/auto-apply.html?utm_source=github&utm_medium=readme_cta&utm_campaign=2027_data_internship)，AI 帮你在企业官网填表，登录、验证码和最终提交由你本人确认。
 
@@ -51,10 +51,10 @@
 ## 目录
 
 - [数据分析师](#数据分析师)（40）
-- [数据治理](#数据治理)（16）
+- [数据治理](#数据治理)（15）
 - [数据开发](#数据开发)（6）
 - [数据采集](#数据采集)（5）
-- [数据仓库](#数据仓库)（5）
+- [数据仓库](#数据仓库)（3）
 - [爬虫工程师](#爬虫工程师)（2）
 
 ## 数据分析师
@@ -121,7 +121,6 @@
 | 哔哩哔哩 | 多模态大模型数据标注/质检实习生-bilibili | 上海 | 2026-11-27 | — | [投递](https://jinliqiuzhi.com/jobs/1174517.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 阿里巴巴 | Agent 数据工程实习生 | 北京 | 2026-11-26 | — | [投递](https://jinliqiuzhi.com/jobs/1174296.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 | 小米 | 电商数据产品专员实习生-2027届 | 武汉 | 2026-11-24 | — | [投递](https://jinliqiuzhi.com/jobs/1194747.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
-| 民生人寿保险 | IT类实习生 | 上海 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1158816.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86) |
 
 ## 数据开发
 
@@ -151,8 +150,6 @@
 | 小红书 | 【练习生】数据与 AI 应用研发工程师 | 北京、上海 | 2026-12-10 | — | [投递](https://jinliqiuzhi.com/jobs/1203060.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93) |
 | 深度求索 | 数仓基建工程师 | 杭州、北京 | 2026-12-01 | — | [投递](https://jinliqiuzhi.com/jobs/1186328.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93) |
 | 度小满金融 | 数据开发实习生（数据集市方向） | 上海 | 2026-11-30 | — | [投递](https://jinliqiuzhi.com/jobs/1183158.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93) |
-| MiniMax | 数仓实习生 | 上海、北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160896.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93) |
-| MiniMax | 数仓实习生 | 上海、北京 | 2026-11-20 | — | [投递](https://jinliqiuzhi.com/jobs/1160836.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E4%BB%93%E5%BA%93) |
 
 ## 爬虫工程师
 
