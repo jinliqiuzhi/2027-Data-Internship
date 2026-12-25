@@ -1,7 +1,439 @@
 {
-  "updated": "2026-12-24",
-  "from": "2026-11-25",
+  "updated": "2026-12-25",
+  "from": "2026-11-26",
   "jobs": [
+    {
+      "id": 1224324,
+      "title": "数据分析实习生",
+      "company": "携程",
+      "brand": "携程",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/8CHl3z9hg44DhmfA1XuQPZ.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/trip/70415#/job/193fa2ab-0d75-4ccf-8649-4e9a601624ff",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学类",
+        "应用统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "数学、统计、计算机、经济学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Python或R至少一种数据分析工具",
+        "分析闭环（发现问题→拆解归因→得出结论）"
+      ],
+      "posted_at": "2026-12-24T10:54:36",
+      "first_seen_at": "2026-12-24T20:21:16.544589",
+      "last_seen_at": "2026-12-24T20:22:20.839438"
+    },
+    {
+      "id": 1224542,
+      "title": "日常实习-风险策略模型实习生（可转正）-国际化事业群【MJ021112】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/e03b2cd2-9c07-4cbc-a89c-be24a29a7de5",
+      "status": "open",
+      "cities": [
+        "杭州"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "浙江",
+          "city": "杭州"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "数据科学",
+        "计算机类"
+      ],
+      "graduation_requirement": "2027届在校生；\n本科及以上学历在校生，计算机、数学、统计学、数据科学等相关专业优先",
+      "major_requirement": "计算机、数学、统计学、数据科学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Hive/Spark",
+        "结构化分析能力"
+      ],
+      "posted_at": "2026-12-24T07:48:37",
+      "first_seen_at": "2026-12-24T20:42:23.159979",
+      "last_seen_at": "2026-12-24T20:43:24.453079"
+    },
+    {
+      "id": 1224546,
+      "title": "日常实习-数据科学实习生-国际化【MJ021107】",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/ded9d9b5-4ce8-4832-a4fb-505b4581f6cd",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": "2027届及以后的在校生；",
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "英文邮件和数据说明",
+        "英语做书面沟通",
+        "基础数据分析能力",
+        "聚类",
+        "决策树",
+        "回归模型"
+      ],
+      "posted_at": "2026-12-24T04:07:46",
+      "first_seen_at": "2026-12-24T20:42:23.159979",
+      "last_seen_at": "2026-12-24T20:43:13.278958"
+    },
+    {
+      "id": 1223829,
+      "title": "数据科学实习生 - TikTok Shop",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7722785355736451381/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "数学类",
+        "统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，统计学、数学、计算机等相关专业优先；",
+      "major_requirement": "统计学、数学、计算机等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL等至少一种脚本语言",
+        "常用数据统计和分析方法",
+        "实验设计和数据回收流程",
+        "英文可作工作语言",
+        "英语进行工作交流"
+      ],
+      "posted_at": "2026-12-24T00:31:42.624000",
+      "first_seen_at": "2026-12-24T19:14:45.526813",
+      "last_seen_at": "2026-12-24T19:20:21.817903"
+    },
+    {
+      "id": 1223834,
+      "title": "数据开发实习生 - 抖音用户增长",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7722712541995157813/detail",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据仓库",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "计算机类",
+        "计算机科学与技术",
+        "软件工程"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
+      "major_requirement": "计算机科学、软件工程、数据工程等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Hive",
+        "Spark",
+        "数据结构",
+        "算法",
+        "操作系统",
+        "网络",
+        "数据库",
+        "业务理解",
+        "逻辑分析",
+        "系统抽象能力",
+        "复杂业务需求拆解并落地为工程方案"
+      ],
+      "posted_at": "2026-12-23T19:52:18.073000",
+      "first_seen_at": "2026-12-24T19:14:45.526813",
+      "last_seen_at": "2026-12-24T19:19:34.256536"
+    },
+    {
+      "id": 1224531,
+      "title": "数据分析实习生(MJ032623)",
+      "company": "携程集团",
+      "brand": "携程集团",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/8CHl3z9hg44DhmfA1XuQPZ.png",
+      "company_tags": [
+        "internet",
+        "listed"
+      ],
+      "url": "https://careers.ctrip.com#/experienced/job-detail/MJ032623",
+      "status": "open",
+      "cities": [
+        "上海"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "上海",
+          "city": "上海"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学类",
+        "应用统计学",
+        "计算机类"
+      ],
+      "graduation_requirement": "本科及以上在读",
+      "major_requirement": "本科及以上在读，数学、统计、计算机、经济学等相关专业优先；",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Python或R至少一种数据分析工具"
+      ],
+      "posted_at": "2026-12-23T16:00:00",
+      "first_seen_at": "2026-12-24T20:40:24.847281",
+      "last_seen_at": "2026-12-24T20:41:20.351520"
+    },
+    {
+      "id": 1224277,
+      "title": "商业分析实习生（供应链团队，深圳，2027实习）",
+      "company": "Beijing Century Joyo Information Technology Co., Ltd. Shenzhen Branch",
+      "brand": "Beijing Century Joyo Information Technology Co., Ltd. Shenzhen Branch",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/3REhoC1rhSY620N21541kH2o.jpg",
+      "company_tags": [
+        "foreign"
+      ],
+      "url": "https://www.amazon.jobs/zh/jobs/10637243/2027",
+      "status": "open",
+      "cities": [
+        "深圳"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "广东",
+          "city": "深圳"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": 0,
+      "years_max": 0,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "管理学"
+      ],
+      "graduation_requirement": "商业分析实习生（供应链团队，深圳，2027实习）\nGraduate between 2027.10 to 2028.9, currently working towards a Bachelors or Masters in Computer Science, Data Science, Business Analytics, Information Management, Supply Chain Management, Logistics, Industrial Engineering, or a related field",
+      "major_requirement": "Graduate between 2027.10 to 2028.9, currently working towards a Bachelors or Masters in Computer Science, Data Science, Business Analytics, Information Management, Supply Chain Management, Logistics, Industrial Engineering, or a related field",
+      "major_status": "required",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": "No prior supply chain experience is required; we will teach you the business.",
+      "graduation_years": [
+        2027,
+        2028
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "Mandarin",
+        "English",
+        "Python",
+        "AI coding assistants (e.g., Claude Code, Cursor, Cline, GitHub Copilot, Q)",
+        "SQL for data querying, analysis, and manipulation across large datasets",
+        "prompt engineering skills",
+        "LLM tools (ChatGPT, Claude, or similar)",
+        "Excel, including pivot tables, lookups, and basic data modeling"
+      ],
+      "posted_at": "2026-12-23T16:00:00",
+      "first_seen_at": "2026-12-24T20:11:02.037060",
+      "last_seen_at": "2026-12-24T20:12:46.432682"
+    },
     {
       "id": 1222754,
       "title": "日常实习-数据分析实习生-国际化【MJ021101】",
@@ -69,7 +501,7 @@
       ],
       "posted_at": "2026-12-23T03:55:50",
       "first_seen_at": "2026-12-23T20:40:23.450762",
-      "last_seen_at": "2026-12-23T20:41:42.145195"
+      "last_seen_at": "2026-12-24T20:42:23.159979"
     },
     {
       "id": 1220930,
@@ -125,7 +557,7 @@
       ],
       "posted_at": "2026-12-22T13:12:19",
       "first_seen_at": "2026-12-22T20:44:22.476238",
-      "last_seen_at": "2026-12-23T20:40:23.450762"
+      "last_seen_at": "2026-12-24T20:42:23.159979"
     },
     {
       "id": 1221229,
@@ -184,7 +616,7 @@
       ],
       "posted_at": "2026-12-22T05:38:13",
       "first_seen_at": "2026-12-22T21:14:36.349885",
-      "last_seen_at": "2026-12-23T21:11:59.716544"
+      "last_seen_at": "2026-12-24T21:19:23.617672"
     },
     {
       "id": 1220244,
@@ -234,7 +666,57 @@
       ],
       "posted_at": "2026-12-22T04:17:08.620000",
       "first_seen_at": "2026-12-22T19:39:29.016297",
-      "last_seen_at": "2026-12-23T19:39:31.366873"
+      "last_seen_at": "2026-12-24T19:37:30.482312"
+    },
+    {
+      "id": 1224084,
+      "title": "具身数据采集实习生",
+      "company": "北京人形机器人创新中心有限公司",
+      "brand": "北京人形机器人创新中心",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/29KXcv2eAEPLUNynXeKqMg.png",
+      "company_tags": [],
+      "url": "https://zitd5je6f7j.jobs.feishu.cn/528096/position/7722065448955201855/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据采集",
+      "education_min": null,
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [],
+      "graduation_requirement": null,
+      "major_requirement": null,
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "基础的电脑操作能力",
+        "设备使用"
+      ],
+      "posted_at": "2026-12-22T03:11:15.393000",
+      "first_seen_at": "2026-12-24T19:37:30.482312",
+      "last_seen_at": "2026-12-24T19:38:26.262738"
     },
     {
       "id": 1220878,
@@ -287,7 +769,7 @@
       "skills": [],
       "posted_at": "2026-12-22T02:01:14",
       "first_seen_at": "2026-12-22T20:39:08.394436",
-      "last_seen_at": "2026-12-23T21:02:22.736918"
+      "last_seen_at": "2026-12-24T20:30:43.221052"
     },
     {
       "id": 1220104,
@@ -347,7 +829,7 @@
       ],
       "posted_at": "2026-12-21T22:14:58.689000",
       "first_seen_at": "2026-12-22T19:27:22.639314",
-      "last_seen_at": "2026-12-23T19:29:22.561996"
+      "last_seen_at": "2026-12-24T19:27:22.731684"
     },
     {
       "id": 1219839,
@@ -416,7 +898,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:10:40.145156",
-      "last_seen_at": "2026-12-23T19:10:42.473840"
+      "last_seen_at": "2026-12-24T19:10:47.735330"
     },
     {
       "id": 1218415,
@@ -478,7 +960,7 @@
       ],
       "posted_at": "2026-12-21T11:50:41",
       "first_seen_at": "2026-12-21T20:20:23.648980",
-      "last_seen_at": "2026-12-23T20:01:01.116148"
+      "last_seen_at": "2026-12-24T20:26:39.473024"
     },
     {
       "id": 1218608,
@@ -539,7 +1021,7 @@
       ],
       "posted_at": "2026-12-21T09:34:26",
       "first_seen_at": "2026-12-21T20:40:41.637547",
-      "last_seen_at": "2026-12-23T20:40:23.450762"
+      "last_seen_at": "2026-12-24T20:42:23.159979"
     },
     {
       "id": 1218418,
@@ -604,7 +1086,7 @@
       ],
       "posted_at": "2026-12-21T09:05:44",
       "first_seen_at": "2026-12-21T20:20:23.648980",
-      "last_seen_at": "2026-12-23T20:01:01.116148"
+      "last_seen_at": "2026-12-24T20:26:39.473024"
     },
     {
       "id": 1217578,
@@ -666,7 +1148,7 @@
       ],
       "posted_at": "2026-12-21T02:52:00",
       "first_seen_at": "2026-12-21T19:18:59.509536",
-      "last_seen_at": "2026-12-23T19:19:03.940011"
+      "last_seen_at": "2026-12-24T19:17:24.586859"
     },
     {
       "id": 1218146,
@@ -750,7 +1232,7 @@
       ],
       "posted_at": "2026-12-21T01:31:39",
       "first_seen_at": "2026-12-21T19:54:58.338691",
-      "last_seen_at": "2026-12-23T19:46:23.093935"
+      "last_seen_at": "2026-12-24T20:05:03.393533"
     },
     {
       "id": 1217455,
@@ -819,7 +1301,7 @@
       ],
       "posted_at": "2026-12-20T22:53:53.589000",
       "first_seen_at": "2026-12-21T19:10:16.289244",
-      "last_seen_at": "2026-12-23T20:26:29.165896"
+      "last_seen_at": "2026-12-24T19:14:45.526813"
     },
     {
       "id": 1219041,
@@ -878,7 +1360,7 @@
       ],
       "posted_at": "2026-12-20T19:24:49",
       "first_seen_at": "2026-12-21T21:02:23.740994",
-      "last_seen_at": "2026-12-23T20:49:05.492863"
+      "last_seen_at": "2026-12-24T20:39:01.987729"
     },
     {
       "id": 1218318,
@@ -938,7 +1420,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:11:03.543417",
-      "last_seen_at": "2026-12-23T19:48:39.788004"
+      "last_seen_at": "2026-12-24T20:25:01.048622"
     },
     {
       "id": 1216537,
@@ -1000,7 +1482,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-23T21:12:54.290895"
+      "last_seen_at": "2026-12-24T21:16:58.161754"
     },
     {
       "id": 1216470,
@@ -1057,7 +1539,7 @@
       ],
       "posted_at": "2026-12-18T06:19:21",
       "first_seen_at": "2026-12-18T21:10:27.363914",
-      "last_seen_at": "2026-12-23T21:03:59.969659"
+      "last_seen_at": "2026-12-24T21:10:42.640947"
     },
     {
       "id": 1215737,
@@ -1123,7 +1605,7 @@
       ],
       "posted_at": "2026-12-18T06:15:00",
       "first_seen_at": "2026-12-18T19:49:05.373445",
-      "last_seen_at": "2026-12-23T19:46:38.452811"
+      "last_seen_at": "2026-12-24T19:47:37.131952"
     },
     {
       "id": 1215284,
@@ -1181,7 +1663,7 @@
       ],
       "posted_at": "2026-12-17T22:34:00.321000",
       "first_seen_at": "2026-12-18T19:14:44.660808",
-      "last_seen_at": "2026-12-23T19:16:46.497887"
+      "last_seen_at": "2026-12-24T19:14:45.526813"
     },
     {
       "id": 1216530,
@@ -1237,7 +1719,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:53:15.443866",
-      "last_seen_at": "2026-12-23T20:38:47.441979"
+      "last_seen_at": "2026-12-24T21:08:23.416844"
     },
     {
       "id": 1216130,
@@ -1297,71 +1779,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:45:14.474968",
-      "last_seen_at": "2026-12-23T20:42:41.704143"
-    },
-    {
-      "id": 1213926,
-      "title": "大数据研发实习生-DAG-日常实习【MJ021059】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/2f84f200-5401-4533-992e-e30393556cc7",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "统计学",
-        "计算机类",
-        "数据科学与大数据技术",
-        "大数据管理与应用"
-      ],
-      "graduation_requirement": "计算机、大数据或统计学相关专业，29届毕业生，全日制本科及以上学历",
-      "major_requirement": "计算机、大数据或统计学相关专业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2029
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "常见AI 工具",
-        "Vibe Coding能力",
-        "BI工具",
-        "SQL",
-        "数据分析能力"
-      ],
-      "posted_at": "2026-12-17T06:06:51",
-      "first_seen_at": "2026-12-17T19:33:15.384698",
-      "last_seen_at": "2026-12-23T20:40:23.450762"
+      "last_seen_at": "2026-12-24T21:10:25.337317"
     },
     {
       "id": 1213323,
@@ -1426,7 +1844,7 @@
       ],
       "posted_at": "2026-12-17T02:29:54.740000",
       "first_seen_at": "2026-12-17T19:11:01.081552",
-      "last_seen_at": "2026-12-23T19:16:46.497887"
+      "last_seen_at": "2026-12-24T19:14:45.526813"
     },
     {
       "id": 1213501,
@@ -1489,7 +1907,7 @@
       ],
       "posted_at": "2026-12-17T02:23:24.063000",
       "first_seen_at": "2026-12-17T19:18:11.309270",
-      "last_seen_at": "2026-12-23T19:21:05.466893"
+      "last_seen_at": "2026-12-24T19:19:23.829316"
     },
     {
       "id": 1213313,
@@ -1556,64 +1974,7 @@
       ],
       "posted_at": "2026-12-16T18:47:06",
       "first_seen_at": "2026-12-17T19:11:55.056934",
-      "last_seen_at": "2026-12-23T19:39:43.826273"
-    },
-    {
-      "id": 1212335,
-      "title": "日常实习-数据分析实习生-国际化【MJ021051】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/95b0b3f4-3119-41f2-9521-e8cfe91c2893",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "master",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [],
-      "graduation_requirement": "2027届在读及以后的在校生",
-      "major_requirement": null,
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel",
-        "SQL 语法",
-        "英语听说读写流利"
-      ],
-      "posted_at": "2026-12-16T06:08:20",
-      "first_seen_at": "2026-12-16T20:40:21.089159",
-      "last_seen_at": "2026-12-23T20:40:23.450762"
+      "last_seen_at": "2026-12-24T19:53:36.660940"
     },
     {
       "id": 1212915,
@@ -1669,7 +2030,7 @@
       ],
       "posted_at": "2026-12-16T06:06:21",
       "first_seen_at": "2026-12-16T22:08:27.336210",
-      "last_seen_at": "2026-12-23T22:12:52.553917"
+      "last_seen_at": "2026-12-24T22:15:29.000394"
     },
     {
       "id": 1211783,
@@ -1723,72 +2084,7 @@
       ],
       "posted_at": "2026-12-16T03:06:00",
       "first_seen_at": "2026-12-16T19:55:14.987154",
-      "last_seen_at": "2026-12-23T19:51:03.336695"
-    },
-    {
-      "id": 1211282,
-      "title": "数据科学实习生 - 汽水音乐",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7719772256680823045/detail",
-      "status": "open",
-      "cities": [
-        "上海",
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        },
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学",
-        "数学类",
-        "统计学",
-        "数据科学"
-      ],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
-      "major_requirement": "本科及以上学历在读，统计学、数学、数据科学、经济学等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SQL",
-        "常见数据分析工具",
-        "数据分析能力"
-      ],
-      "posted_at": "2026-12-15T21:41:48.311000",
-      "first_seen_at": "2026-12-16T19:13:46.237439",
-      "last_seen_at": "2026-12-23T19:16:46.497887"
+      "last_seen_at": "2026-12-24T20:45:01.091186"
     },
     {
       "id": 1212488,
@@ -1853,7 +2149,7 @@
       ],
       "posted_at": "2026-12-15T19:56:47",
       "first_seen_at": "2026-12-16T20:54:20.694102",
-      "last_seen_at": "2026-12-23T20:56:22.848215"
+      "last_seen_at": "2026-12-24T20:56:24.228235"
     },
     {
       "id": 1212468,
@@ -1918,71 +2214,7 @@
       ],
       "posted_at": "2026-12-15T19:56:47",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-23T20:49:05.492863"
-    },
-    {
-      "id": 1211285,
-      "title": "数据科学实习生 - 抖音搜索",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7719741953870760197/detail",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "数学类",
-        "统计学",
-        "计算机类"
-      ],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n本科及以上学历在读，数学、统计学、计算机、商业分析等相关专业；",
-      "major_requirement": "本科及以上学历在读，数学、统计学、计算机、商业分析等相关专业；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SQL",
-        "R、Python或其他脚本语言使用经验",
-        "回归、分类、聚类等机器学习相关能力",
-        "AI工具",
-        "Python编程与调试能力",
-        "大模型及AI Agent的基本原理",
-        "平台CLI调用",
-        "Prompt优化",
-        "数据结果校验"
-      ],
-      "posted_at": "2026-12-15T19:44:27.382000",
-      "first_seen_at": "2026-12-16T19:13:46.237439",
-      "last_seen_at": "2026-12-23T20:34:49.334110"
+      "last_seen_at": "2026-12-24T20:39:01.987729"
     },
     {
       "id": 1209865,
@@ -2040,7 +2272,7 @@
       ],
       "posted_at": "2026-12-15T08:10:09",
       "first_seen_at": "2026-12-15T20:28:43.565349",
-      "last_seen_at": "2026-12-23T20:25:32.410884"
+      "last_seen_at": "2026-12-24T20:31:56.982835"
     },
     {
       "id": 1208621,
@@ -2103,7 +2335,7 @@
       ],
       "posted_at": "2026-12-14T22:08:42.021000",
       "first_seen_at": "2026-12-15T19:07:51.310983",
-      "last_seen_at": "2026-12-23T19:07:28.575797"
+      "last_seen_at": "2026-12-24T19:05:33.081117"
     },
     {
       "id": 1208066,
@@ -2165,7 +2397,7 @@
       ],
       "posted_at": "2026-12-14T17:05:16.511799",
       "first_seen_at": "2026-12-14T21:20:28.843324",
-      "last_seen_at": "2026-12-23T21:32:51.958790"
+      "last_seen_at": "2026-12-24T21:36:32.499688"
     },
     {
       "id": 1208454,
@@ -2220,7 +2452,7 @@
       ],
       "posted_at": "2026-12-14T03:38:55",
       "first_seen_at": "2026-12-14T22:36:31.813116",
-      "last_seen_at": "2026-12-23T22:36:32.698333"
+      "last_seen_at": "2026-12-24T22:38:48.808214"
     },
     {
       "id": 1207396,
@@ -2281,7 +2513,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:28:53.027173",
-      "last_seen_at": "2026-12-23T19:43:17.559933"
+      "last_seen_at": "2026-12-24T20:26:22.713689"
     },
     {
       "id": 1205531,
@@ -2348,7 +2580,7 @@
       ],
       "posted_at": "2026-12-11T10:50:55",
       "first_seen_at": "2026-12-11T21:42:56.504678",
-      "last_seen_at": "2026-12-23T20:30:22.696391"
+      "last_seen_at": "2026-12-24T20:34:23.328192"
     },
     {
       "id": 1203582,
@@ -2409,7 +2641,7 @@
       ],
       "posted_at": "2026-12-11T02:14:20",
       "first_seen_at": "2026-12-11T13:00:57.559904",
-      "last_seen_at": "2026-12-23T20:20:22.818788"
+      "last_seen_at": "2026-12-24T20:25:00.194288"
     },
     {
       "id": 1205038,
@@ -2468,7 +2700,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:49:14.091576",
-      "last_seen_at": "2026-12-23T20:42:41.704143"
+      "last_seen_at": "2026-12-24T21:10:25.337317"
     },
     {
       "id": 1204324,
@@ -2524,7 +2756,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:37:32.818886",
-      "last_seen_at": "2026-12-23T19:27:10.722684"
+      "last_seen_at": "2026-12-24T19:29:07.657795"
     },
     {
       "id": 1203580,
@@ -2583,7 +2815,7 @@
       ],
       "posted_at": "2026-12-10T06:43:30",
       "first_seen_at": "2026-12-11T12:51:56.857661",
-      "last_seen_at": "2026-12-23T20:22:28.198643"
+      "last_seen_at": "2026-12-24T20:26:28.850903"
     },
     {
       "id": 1202495,
@@ -2641,7 +2873,7 @@
       ],
       "posted_at": "2026-12-10T03:19:40",
       "first_seen_at": "2026-12-10T20:37:14.791831",
-      "last_seen_at": "2026-12-23T19:51:03.336695"
+      "last_seen_at": "2026-12-24T20:45:01.091186"
     },
     {
       "id": 1203024,
@@ -2703,7 +2935,7 @@
       ],
       "posted_at": "2026-12-10T00:31:48",
       "first_seen_at": "2026-12-10T21:13:07.881277",
-      "last_seen_at": "2026-12-23T20:49:05.492863"
+      "last_seen_at": "2026-12-24T20:39:01.987729"
     },
     {
       "id": 1203060,
@@ -2772,7 +3004,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-23T20:42:41.704143"
+      "last_seen_at": "2026-12-24T21:10:25.337317"
     },
     {
       "id": 1201091,
@@ -2833,7 +3065,7 @@
       ],
       "posted_at": "2026-12-09T07:32:36",
       "first_seen_at": "2026-12-09T21:23:00.664410",
-      "last_seen_at": "2026-12-23T21:13:14.309794"
+      "last_seen_at": "2026-12-24T21:17:18.454399"
     },
     {
       "id": 1199379,
@@ -2886,7 +3118,7 @@
       ],
       "posted_at": "2026-12-09T07:31:58",
       "first_seen_at": "2026-12-09T19:32:11.472543",
-      "last_seen_at": "2026-12-23T19:23:47.252411"
+      "last_seen_at": "2026-12-24T19:25:37.932795"
     },
     {
       "id": 1199303,
@@ -2939,7 +3171,7 @@
       ],
       "posted_at": "2026-12-09T07:31:58",
       "first_seen_at": "2026-12-09T19:30:13.529472",
-      "last_seen_at": "2026-12-23T19:24:22.316761"
+      "last_seen_at": "2026-12-24T19:26:13.459732"
     },
     {
       "id": 1199248,
@@ -2991,7 +3223,7 @@
       ],
       "posted_at": "2026-12-09T07:31:58",
       "first_seen_at": "2026-12-09T19:28:53.481769",
-      "last_seen_at": "2026-12-23T19:21:04.882829"
+      "last_seen_at": "2026-12-24T19:23:05.753679"
     },
     {
       "id": 1197355,
@@ -3047,7 +3279,7 @@
       ],
       "posted_at": "2026-12-08T07:52:57",
       "first_seen_at": "2026-12-08T19:47:36.871652",
-      "last_seen_at": "2026-12-23T20:25:26.635768"
+      "last_seen_at": "2026-12-24T20:31:51.187230"
     },
     {
       "id": 1197415,
@@ -3108,7 +3340,7 @@
       ],
       "posted_at": "2026-12-08T00:53:08.836000",
       "first_seen_at": "2026-12-08T19:52:54.794244",
-      "last_seen_at": "2026-12-23T19:37:36.462540"
+      "last_seen_at": "2026-12-24T19:35:20.870129"
     },
     {
       "id": 1198548,
@@ -3169,7 +3401,7 @@
       ],
       "posted_at": "2026-12-07T18:34:46",
       "first_seen_at": "2026-12-08T21:09:58.582119",
-      "last_seen_at": "2026-12-23T20:56:22.848215"
+      "last_seen_at": "2026-12-24T20:56:24.228235"
     },
     {
       "id": 1198503,
@@ -3230,7 +3462,7 @@
       ],
       "posted_at": "2026-12-07T18:34:46",
       "first_seen_at": "2026-12-08T21:01:39.175527",
-      "last_seen_at": "2026-12-23T20:49:05.492863"
+      "last_seen_at": "2026-12-24T20:39:01.987729"
     },
     {
       "id": 1195450,
@@ -3343,7 +3575,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:21:58.096502",
-      "last_seen_at": "2026-12-23T19:43:17.559933"
+      "last_seen_at": "2026-12-24T20:26:22.713689"
     },
     {
       "id": 1209771,
@@ -3385,7 +3617,7 @@
       "skills": [],
       "posted_at": "2026-12-04T07:07:39",
       "first_seen_at": "2026-12-15T20:15:25.769106",
-      "last_seen_at": "2026-12-23T19:59:16.098776"
+      "last_seen_at": "2026-12-24T20:01:21.912780"
     },
     {
       "id": 1192808,
@@ -3564,7 +3796,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:58:36.363920",
-      "last_seen_at": "2026-12-23T20:30:52.718269"
+      "last_seen_at": "2026-12-24T20:45:01.823697"
     },
     {
       "id": 1192741,
@@ -3622,66 +3854,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-23T20:54:23.574397"
-    },
-    {
-      "id": 1183951,
-      "title": "数据分析实习生",
-      "company": "Amer Sports（亚玛芬体育）",
-      "brand": "Amer Sports",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/2XPlFJvmIEEb8yeS3hvsNa.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/amersports/149369#/job/adbcddbb-9dbb-49f0-892c-b0a1eeeb7cfc",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "消费/零售"
-      ],
-      "majors": [
-        "经济学",
-        "数学类",
-        "统计学",
-        "数据科学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，统计学、数据科学、经济学、数学等统计相关专业毕业",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SQL语句",
-        "数据查询",
-        "PPT",
-        "EXCEL"
-      ],
-      "posted_at": "2026-12-03T09:28:48",
-      "first_seen_at": "2026-12-03T16:04:02.067633",
-      "last_seen_at": "2026-12-23T21:12:34.839117"
+      "last_seen_at": "2026-12-24T20:56:23.349977"
     },
     {
       "id": 1184852,
@@ -3745,63 +3918,7 @@
       ],
       "posted_at": "2026-12-02T19:11:44.828000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-23T19:16:46.497887"
-    },
-    {
-      "id": 1184081,
-      "title": "上海实习-HHQ-数据分析",
-      "company": "佛瑞亚",
-      "brand": "佛瑞亚",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4vjtoZ2ALyuEByKIO2mhX4s.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/faurecia/146093#/job/c873bb54-f9e3-4231-9fb0-d1f0827c9bd4",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "机械/制造"
-      ],
-      "majors": [
-        "统计学"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "统计学， 机器学习与大数据应用类型专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": 150,
-      "salary_max": 170,
-      "skills": [
-        "office",
-        "Excel函数",
-        "ppt",
-        "制作思路"
-      ],
-      "posted_at": "2026-12-02T05:36:58",
-      "first_seen_at": "2026-12-03T16:05:10.940071",
-      "last_seen_at": "2026-12-23T21:11:25.775502"
+      "last_seen_at": "2026-12-24T19:14:45.526813"
     },
     {
       "id": 1189445,
@@ -3865,7 +3982,7 @@
       ],
       "posted_at": "2026-12-01T16:00:00",
       "first_seen_at": "2026-12-03T18:13:51.769143",
-      "last_seen_at": "2026-12-23T20:42:41.704143"
+      "last_seen_at": "2026-12-24T21:10:25.337317"
     },
     {
       "id": 1189981,
@@ -3919,7 +4036,7 @@
       ],
       "posted_at": "2026-12-01T11:40:41",
       "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-23T19:59:16.098776"
+      "last_seen_at": "2026-12-24T20:01:21.912780"
     },
     {
       "id": 1189987,
@@ -3986,7 +4103,7 @@
       ],
       "posted_at": "2026-12-01T11:38:16",
       "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-23T19:59:16.098776"
+      "last_seen_at": "2026-12-24T20:01:21.912780"
     },
     {
       "id": 1186328,
@@ -4054,7 +4171,7 @@
       ],
       "posted_at": "2026-12-01T05:28:13",
       "first_seen_at": "2026-12-03T16:43:51.620695",
-      "last_seen_at": "2026-12-23T19:09:09.720915"
+      "last_seen_at": "2026-12-24T19:09:06.358007"
     },
     {
       "id": 1183158,
@@ -4115,7 +4232,7 @@
       ],
       "posted_at": "2026-11-30T05:42:48.327000",
       "first_seen_at": "2026-11-30T21:37:16.823355",
-      "last_seen_at": "2026-12-23T19:07:02.057461"
+      "last_seen_at": "2026-12-24T19:05:08.670022"
     },
     {
       "id": 1177350,
@@ -4180,7 +4297,7 @@
       ],
       "posted_at": "2026-11-27T16:56:33",
       "first_seen_at": "2026-11-27T19:28:05.006276",
-      "last_seen_at": "2026-12-23T20:01:01.116148"
+      "last_seen_at": "2026-12-24T20:26:39.473024"
     },
     {
       "id": 1177138,
@@ -4239,7 +4356,7 @@
       ],
       "posted_at": "2026-11-27T16:03:46",
       "first_seen_at": "2026-11-27T19:07:54.562729",
-      "last_seen_at": "2026-12-23T21:02:22.736918"
+      "last_seen_at": "2026-12-24T20:30:43.221052"
     },
     {
       "id": 1177377,
@@ -4301,7 +4418,7 @@
       ],
       "posted_at": "2026-11-27T00:00:00",
       "first_seen_at": "2026-11-27T19:30:59.691934",
-      "last_seen_at": "2026-12-23T20:30:52.718269"
+      "last_seen_at": "2026-12-24T20:45:01.823697"
     },
     {
       "id": 1174517,
@@ -4369,7 +4486,7 @@
       ],
       "posted_at": "2026-11-26T17:42:51",
       "first_seen_at": "2026-11-26T19:29:48.533476",
-      "last_seen_at": "2026-12-23T20:01:01.116148"
+      "last_seen_at": "2026-12-24T20:26:39.473024"
     },
     {
       "id": 1174004,
@@ -4432,7 +4549,7 @@
       ],
       "posted_at": "2026-11-26T06:25:23",
       "first_seen_at": "2026-11-26T19:04:50.734168",
-      "last_seen_at": "2026-12-23T19:51:03.336695"
+      "last_seen_at": "2026-12-24T20:45:01.091186"
     },
     {
       "id": 1174296,
@@ -4505,59 +4622,7 @@
       ],
       "posted_at": "2026-11-26T03:52:09",
       "first_seen_at": "2026-11-26T19:15:05.639524",
-      "last_seen_at": "2026-12-23T19:46:23.093935"
-    },
-    {
-      "id": 1172629,
-      "title": "资源规划实习生-大连",
-      "company": "特斯拉",
-      "brand": "特斯拉",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4E1tmE19H3TL1MZOV5dW9Qj.png",
-      "company_tags": [
-        "foreign"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/tesla/41460#/job/e7eb27cb-ffa6-43af-9755-94ccb58dd3fa",
-      "status": "open",
-      "cities": [
-        "大连"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "辽宁",
-          "city": "大连"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "bachelor",
-      "years_min": 0,
-      "years_max": 0,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [],
-      "graduation_requirement": null,
-      "major_requirement": "本科或以上学历，理工科专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Excel数据处理经验",
-        "数据透视表、VLOOKUP、条件格式"
-      ],
-      "posted_at": "2026-11-25T15:16:18",
-      "first_seen_at": "2026-11-25T21:09:38.565800",
-      "last_seen_at": "2026-12-23T20:36:18.835914"
+      "last_seen_at": "2026-12-24T20:05:03.393533"
     }
   ]
 }
