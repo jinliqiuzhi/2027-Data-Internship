@@ -1,7 +1,130 @@
 {
-  "updated": "2026-12-30",
-  "from": "2026-12-01",
+  "updated": "2026-12-31",
+  "from": "2026-12-02",
   "jobs": [
+    {
+      "id": 1232279,
+      "title": "日常实习-数据分析实习生-网约车",
+      "company": "滴滴",
+      "brand": "滴滴",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
+      "company_tags": [
+        "internet",
+        "unicorn",
+        "listed"
+      ],
+      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/7e84c1e1-0a48-40d4-9c34-230d8c544f55",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "bachelor",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "统计学",
+        "计算机类",
+        "工商管理"
+      ],
+      "graduation_requirement": "2027届及以后的在校本硕博学生，至少能稳定实习4个月，每周5天学习能力强，思维敏捷；",
+      "major_requirement": "计算机、工商管理、统计学等相关背景优先，有数据分析相关实习经历、有志于从事数据分析工作者优先。",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [
+        2027
+      ],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "常用统计分析方法",
+        "编程语言",
+        "excel",
+        "sql"
+      ],
+      "posted_at": "2026-12-30T03:42:09",
+      "first_seen_at": "2026-12-30T20:48:44.515105",
+      "last_seen_at": "2026-12-30T20:50:23.025960"
+    },
+    {
+      "id": 1231324,
+      "title": "经营分析实习生 - 抖音电商运营",
+      "company": "字节跳动",
+      "brand": "字节跳动",
+      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
+      "company_tags": [
+        "internet",
+        "unicorn"
+      ],
+      "url": "https://jobs.bytedance.com/campus/position/7725009949982624005/detail",
+      "status": "open",
+      "cities": [
+        "北京"
+      ],
+      "locations": [
+        {
+          "country": "CN",
+          "province": "北京",
+          "city": "北京"
+        }
+      ],
+      "recruit_type": "intern",
+      "category": "技术",
+      "subcategory": "数据",
+      "category_l3": "数据分析师",
+      "education_min": "master",
+      "years_min": null,
+      "years_max": null,
+      "industries": [
+        "互联网/软件"
+      ],
+      "majors": [
+        "经济学",
+        "数学类",
+        "统计学",
+        "数据科学"
+      ],
+      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。\n硕士及以上学位在读，统计学、经济学、商业分析、数学、数据科学等相关专业优先；",
+      "major_requirement": "统计学、经济学、商业分析、数学、数据科学等相关专业优先",
+      "major_status": "unknown",
+      "overseas_students": null,
+      "experience_level": "fresh",
+      "experience_requirement": null,
+      "graduation_years": [],
+      "accepts_fresh_grad": true,
+      "deadline": null,
+      "internship": null,
+      "salary_min": null,
+      "salary_max": null,
+      "skills": [
+        "SQL",
+        "Tableau",
+        "Power BI",
+        "主流AI工具的使用",
+        "数据分析能力"
+      ],
+      "posted_at": "2026-12-30T00:27:25.170000",
+      "first_seen_at": "2026-12-30T19:16:41.243905",
+      "last_seen_at": "2026-12-30T19:21:00.309083"
+    },
     {
       "id": 1229778,
       "title": "数据开发实习生 - 抖音用户增长",
@@ -64,7 +187,7 @@
       ],
       "posted_at": "2026-12-28T22:10:06.352000",
       "first_seen_at": "2026-12-29T19:30:54.362034",
-      "last_seen_at": "2026-12-29T19:36:27.021956"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1228139,
@@ -129,7 +252,7 @@
       ],
       "posted_at": "2026-12-28T13:02:58",
       "first_seen_at": "2026-12-28T20:28:24.694802",
-      "last_seen_at": "2026-12-29T20:28:58.754884"
+      "last_seen_at": "2026-12-30T20:26:50.629872"
     },
     {
       "id": 1228420,
@@ -192,7 +315,7 @@
       ],
       "posted_at": "2026-12-28T11:04:45",
       "first_seen_at": "2026-12-28T20:46:22.655715",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1228096,
@@ -244,7 +367,7 @@
       ],
       "posted_at": "2026-12-28T08:13:49",
       "first_seen_at": "2026-12-28T20:21:41.204042",
-      "last_seen_at": "2026-12-29T20:22:21.942931"
+      "last_seen_at": "2026-12-30T20:24:18.664716"
     },
     {
       "id": 1228069,
@@ -303,7 +426,7 @@
       ],
       "posted_at": "2026-12-28T05:19:10",
       "first_seen_at": "2026-12-28T20:15:02.600343",
-      "last_seen_at": "2026-12-29T20:17:01.151161"
+      "last_seen_at": "2026-12-30T20:16:24.498189"
     },
     {
       "id": 1227534,
@@ -366,7 +489,7 @@
       ],
       "posted_at": "2026-12-28T00:47:52.753000",
       "first_seen_at": "2026-12-28T19:14:50.893718",
-      "last_seen_at": "2026-12-29T20:04:24.795172"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1227537,
@@ -449,7 +572,7 @@
       ],
       "posted_at": "2026-12-27T23:10:04.906000",
       "first_seen_at": "2026-12-28T19:14:50.893718",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1228385,
@@ -508,7 +631,7 @@
       ],
       "posted_at": "2026-12-27T16:00:00",
       "first_seen_at": "2026-12-28T20:44:23.176802",
-      "last_seen_at": "2026-12-29T20:48:25.139890"
+      "last_seen_at": "2026-12-30T20:01:19.100021"
     },
     {
       "id": 1228617,
@@ -553,7 +676,7 @@
       "skills": [],
       "posted_at": "2026-12-26T03:13:00",
       "first_seen_at": "2026-12-28T20:58:36.149212",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1225929,
@@ -622,7 +745,7 @@
       ],
       "posted_at": "2026-12-25T10:15:53",
       "first_seen_at": "2026-12-25T19:53:11.692770",
-      "last_seen_at": "2026-12-29T19:53:06.454241"
+      "last_seen_at": "2026-12-30T19:55:07.925301"
     },
     {
       "id": 1226183,
@@ -691,7 +814,7 @@
       ],
       "posted_at": "2026-12-25T08:04:32",
       "first_seen_at": "2026-12-25T20:40:42.190119",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1226185,
@@ -760,7 +883,7 @@
       ],
       "posted_at": "2026-12-25T03:52:50",
       "first_seen_at": "2026-12-25T20:40:42.190119",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1226186,
@@ -823,7 +946,7 @@
       ],
       "posted_at": "2026-12-25T03:51:22",
       "first_seen_at": "2026-12-25T20:40:42.190119",
-      "last_seen_at": "2026-12-29T20:48:39.411025"
+      "last_seen_at": "2026-12-30T20:50:23.025960"
     },
     {
       "id": 1226047,
@@ -883,7 +1006,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:11:05.469926",
-      "last_seen_at": "2026-12-29T20:08:59.592935"
+      "last_seen_at": "2026-12-30T20:02:26.470770"
     },
     {
       "id": 1226038,
@@ -944,7 +1067,7 @@
       ],
       "posted_at": "2026-12-24T16:00:00",
       "first_seen_at": "2026-12-25T20:11:05.469926",
-      "last_seen_at": "2026-12-29T20:08:59.592935"
+      "last_seen_at": "2026-12-30T20:02:26.470770"
     },
     {
       "id": 1224324,
@@ -1004,71 +1127,7 @@
       ],
       "posted_at": "2026-12-24T10:54:36",
       "first_seen_at": "2026-12-24T20:21:16.544589",
-      "last_seen_at": "2026-12-29T20:17:01.151161"
-    },
-    {
-      "id": 1224542,
-      "title": "日常实习-风险策略模型实习生（可转正-杭州）-国际化事业群【MJ021112】",
-      "company": "滴滴",
-      "brand": "滴滴",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/4wZ2dD3xstX22vT4WA1M8bux.png",
-      "company_tags": [
-        "internet",
-        "unicorn",
-        "listed"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/didiglobal/6222#/job/e03b2cd2-9c07-4cbc-a89c-be24a29a7de5",
-      "status": "open",
-      "cities": [
-        "杭州"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "数学类",
-        "统计学",
-        "数据科学",
-        "计算机类",
-        "数据科学与大数据技术"
-      ],
-      "graduation_requirement": "1、2027届在校生；\n2、本科及以上学历在校生，计算机、数学、统计学、数据科学等相关专业优先；",
-      "major_requirement": "本科及以上学历在校生，计算机、数学、统计学、数据科学等相关专业优先；",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2027
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SQL",
-        "Hive/Spark",
-        "数据提取和分析",
-        "逻辑思维和结构化分析能力"
-      ],
-      "posted_at": "2026-12-24T07:48:37",
-      "first_seen_at": "2026-12-24T20:42:23.159979",
-      "last_seen_at": "2026-12-29T21:16:38.437662"
+      "last_seen_at": "2026-12-30T20:16:24.498189"
     },
     {
       "id": 1223829,
@@ -1128,74 +1187,7 @@
       ],
       "posted_at": "2026-12-24T00:31:42.624000",
       "first_seen_at": "2026-12-24T19:14:45.526813",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
-    },
-    {
-      "id": 1223834,
-      "title": "数据开发实习生 - 抖音用户增长",
-      "company": "字节跳动",
-      "brand": "字节跳动",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/33YlcY3exEpJ1aK8WQ2pkJdd.png",
-      "company_tags": [
-        "internet",
-        "unicorn"
-      ],
-      "url": "https://jobs.bytedance.com/campus/position/7722712541995157813/detail",
-      "status": "open",
-      "cities": [
-        "深圳"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "广东",
-          "city": "深圳"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据仓库",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类",
-        "计算机科学与技术",
-        "软件工程"
-      ],
-      "graduation_requirement": "日常实习：面向全体在校生，为符合岗位要求的同学提供为期3个月及以上的项目实践机会。",
-      "major_requirement": "计算机科学、软件工程、数据工程等相关专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SQL",
-        "Hive",
-        "Spark",
-        "数据结构",
-        "算法",
-        "操作系统",
-        "网络",
-        "数据库",
-        "业务理解",
-        "逻辑分析",
-        "系统抽象能力",
-        "复杂业务需求拆解并落地为工程方案"
-      ],
-      "posted_at": "2026-12-23T19:52:18.073000",
-      "first_seen_at": "2026-12-24T19:14:45.526813",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     },
     {
       "id": 1224531,
@@ -1254,7 +1246,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T20:40:24.847281",
-      "last_seen_at": "2026-12-29T20:48:25.139890"
+      "last_seen_at": "2026-12-30T20:01:19.100021"
     },
     {
       "id": 1224277,
@@ -1317,7 +1309,7 @@
       ],
       "posted_at": "2026-12-23T16:00:00",
       "first_seen_at": "2026-12-24T20:11:02.037060",
-      "last_seen_at": "2026-12-29T20:08:59.592935"
+      "last_seen_at": "2026-12-30T20:02:26.470770"
     },
     {
       "id": 1222693,
@@ -1366,7 +1358,7 @@
       ],
       "posted_at": "2026-12-23T05:50:03",
       "first_seen_at": "2026-12-23T20:37:17.778788",
-      "last_seen_at": "2026-12-29T20:45:41.293502"
+      "last_seen_at": "2026-12-30T20:45:55.828985"
     },
     {
       "id": 1221229,
@@ -1425,7 +1417,7 @@
       ],
       "posted_at": "2026-12-22T05:38:13",
       "first_seen_at": "2026-12-22T21:14:36.349885",
-      "last_seen_at": "2026-12-29T21:27:43.553602"
+      "last_seen_at": "2026-12-30T21:22:28.192812"
     },
     {
       "id": 1220244,
@@ -1475,7 +1467,7 @@
       ],
       "posted_at": "2026-12-22T04:17:08.620000",
       "first_seen_at": "2026-12-22T19:39:29.016297",
-      "last_seen_at": "2026-12-29T19:43:39.629459"
+      "last_seen_at": "2026-12-30T19:43:33.955106"
     },
     {
       "id": 1224084,
@@ -1525,7 +1517,7 @@
       ],
       "posted_at": "2026-12-22T03:11:15.393000",
       "first_seen_at": "2026-12-24T19:37:30.482312",
-      "last_seen_at": "2026-12-29T19:43:39.629459"
+      "last_seen_at": "2026-12-30T19:43:33.955106"
     },
     {
       "id": 1220104,
@@ -1585,7 +1577,7 @@
       ],
       "posted_at": "2026-12-21T22:14:58.689000",
       "first_seen_at": "2026-12-22T19:27:22.639314",
-      "last_seen_at": "2026-12-29T19:33:21.627848"
+      "last_seen_at": "2026-12-30T19:31:00.842053"
     },
     {
       "id": 1219839,
@@ -1654,7 +1646,7 @@
       ],
       "posted_at": "2026-12-21T16:00:00",
       "first_seen_at": "2026-12-22T19:10:40.145156",
-      "last_seen_at": "2026-12-29T19:02:42.967234"
+      "last_seen_at": "2026-12-30T19:02:41.853764"
     },
     {
       "id": 1218415,
@@ -1716,7 +1708,7 @@
       ],
       "posted_at": "2026-12-21T11:50:41",
       "first_seen_at": "2026-12-21T20:20:23.648980",
-      "last_seen_at": "2026-12-29T20:30:57.543527"
+      "last_seen_at": "2026-12-30T20:12:25.850735"
     },
     {
       "id": 1218418,
@@ -1781,7 +1773,7 @@
       ],
       "posted_at": "2026-12-21T09:05:44",
       "first_seen_at": "2026-12-21T20:20:23.648980",
-      "last_seen_at": "2026-12-29T20:30:57.543527"
+      "last_seen_at": "2026-12-30T20:12:25.850735"
     },
     {
       "id": 1217578,
@@ -1843,7 +1835,7 @@
       ],
       "posted_at": "2026-12-21T02:52:00",
       "first_seen_at": "2026-12-21T19:18:59.509536",
-      "last_seen_at": "2026-12-29T19:14:12.436369"
+      "last_seen_at": "2026-12-30T19:17:19.914494"
     },
     {
       "id": 1218146,
@@ -1927,7 +1919,7 @@
       ],
       "posted_at": "2026-12-21T01:31:39",
       "first_seen_at": "2026-12-21T19:54:58.338691",
-      "last_seen_at": "2026-12-29T20:06:59.286453"
+      "last_seen_at": "2026-12-30T20:02:24.248615"
     },
     {
       "id": 1219041,
@@ -1986,7 +1978,7 @@
       ],
       "posted_at": "2026-12-20T19:24:49",
       "first_seen_at": "2026-12-21T21:02:23.740994",
-      "last_seen_at": "2026-12-29T21:03:17.293160"
+      "last_seen_at": "2026-12-30T20:54:59.703675"
     },
     {
       "id": 1218318,
@@ -2046,7 +2038,7 @@
       ],
       "posted_at": "2026-12-20T16:00:00",
       "first_seen_at": "2026-12-21T20:11:03.543417",
-      "last_seen_at": "2026-12-29T20:24:58.770703"
+      "last_seen_at": "2026-12-30T20:08:22.470652"
     },
     {
       "id": 1216537,
@@ -2108,7 +2100,7 @@
       ],
       "posted_at": "2026-12-18T12:50:20",
       "first_seen_at": "2026-12-18T21:22:01.017928",
-      "last_seen_at": "2026-12-29T21:27:51.036766"
+      "last_seen_at": "2026-12-30T21:22:35.618110"
     },
     {
       "id": 1216470,
@@ -2165,7 +2157,7 @@
       ],
       "posted_at": "2026-12-18T06:19:21",
       "first_seen_at": "2026-12-18T21:10:27.363914",
-      "last_seen_at": "2026-12-29T21:19:15.116592"
+      "last_seen_at": "2026-12-30T21:15:15.496631"
     },
     {
       "id": 1215737,
@@ -2231,7 +2223,7 @@
       ],
       "posted_at": "2026-12-18T06:15:00",
       "first_seen_at": "2026-12-18T19:49:05.373445",
-      "last_seen_at": "2026-12-29T19:48:26.765255"
+      "last_seen_at": "2026-12-30T19:51:08.912562"
     },
     {
       "id": 1216530,
@@ -2287,7 +2279,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:53:15.443866",
-      "last_seen_at": "2026-12-29T21:20:23.678171"
+      "last_seen_at": "2026-12-30T21:02:48.171381"
     },
     {
       "id": 1216130,
@@ -2347,7 +2339,7 @@
       ],
       "posted_at": "2026-12-17T16:00:00",
       "first_seen_at": "2026-12-18T20:45:14.474968",
-      "last_seen_at": "2026-12-29T19:55:01.140820"
+      "last_seen_at": "2026-12-30T20:56:42.225981"
     },
     {
       "id": 1213501,
@@ -2410,7 +2402,7 @@
       ],
       "posted_at": "2026-12-17T02:23:24.063000",
       "first_seen_at": "2026-12-17T19:18:11.309270",
-      "last_seen_at": "2026-12-29T19:25:20.619273"
+      "last_seen_at": "2026-12-30T19:23:19.458679"
     },
     {
       "id": 1213313,
@@ -2477,7 +2469,7 @@
       ],
       "posted_at": "2026-12-16T18:47:06",
       "first_seen_at": "2026-12-17T19:11:55.056934",
-      "last_seen_at": "2026-12-29T20:01:35.622190"
+      "last_seen_at": "2026-12-30T19:31:21.779695"
     },
     {
       "id": 1212915,
@@ -2533,7 +2525,7 @@
       ],
       "posted_at": "2026-12-16T06:06:21",
       "first_seen_at": "2026-12-16T22:08:27.336210",
-      "last_seen_at": "2026-12-29T22:21:15.167370"
+      "last_seen_at": "2026-12-30T22:16:37.741090"
     },
     {
       "id": 1211783,
@@ -2587,7 +2579,7 @@
       ],
       "posted_at": "2026-12-16T03:06:00",
       "first_seen_at": "2026-12-16T19:55:14.987154",
-      "last_seen_at": "2026-12-29T20:49:05.435255"
+      "last_seen_at": "2026-12-30T21:05:11.881025"
     },
     {
       "id": 1212488,
@@ -2652,7 +2644,7 @@
       ],
       "posted_at": "2026-12-15T19:56:47",
       "first_seen_at": "2026-12-16T20:54:20.694102",
-      "last_seen_at": "2026-12-29T21:06:23.421372"
+      "last_seen_at": "2026-12-30T20:55:17.428141"
     },
     {
       "id": 1212468,
@@ -2717,7 +2709,7 @@
       ],
       "posted_at": "2026-12-15T19:56:47",
       "first_seen_at": "2026-12-16T20:53:15.235281",
-      "last_seen_at": "2026-12-29T21:03:17.293160"
+      "last_seen_at": "2026-12-30T20:54:59.703675"
     },
     {
       "id": 1209865,
@@ -2775,7 +2767,7 @@
       ],
       "posted_at": "2026-12-15T08:10:09",
       "first_seen_at": "2026-12-15T20:28:43.565349",
-      "last_seen_at": "2026-12-29T20:41:10.733261"
+      "last_seen_at": "2026-12-30T20:40:03.664712"
     },
     {
       "id": 1208621,
@@ -2838,7 +2830,7 @@
       ],
       "posted_at": "2026-12-14T22:08:42.021000",
       "first_seen_at": "2026-12-15T19:07:51.310983",
-      "last_seen_at": "2026-12-29T19:07:22.860082"
+      "last_seen_at": "2026-12-30T19:07:28.479914"
     },
     {
       "id": 1208066,
@@ -2900,7 +2892,7 @@
       ],
       "posted_at": "2026-12-14T17:05:16.511799",
       "first_seen_at": "2026-12-14T21:20:28.843324",
-      "last_seen_at": "2026-12-29T21:34:44.096029"
+      "last_seen_at": "2026-12-30T21:21:18.477196"
     },
     {
       "id": 1208454,
@@ -2955,7 +2947,7 @@
       ],
       "posted_at": "2026-12-14T03:38:55",
       "first_seen_at": "2026-12-14T22:36:31.813116",
-      "last_seen_at": "2026-12-29T22:42:22.824834"
+      "last_seen_at": "2026-12-30T22:36:52.417873"
     },
     {
       "id": 1207396,
@@ -3016,7 +3008,7 @@
       ],
       "posted_at": "2026-12-13T16:00:00",
       "first_seen_at": "2026-12-14T20:28:53.027173",
-      "last_seen_at": "2026-12-29T20:26:57.312187"
+      "last_seen_at": "2026-12-30T20:08:23.193399"
     },
     {
       "id": 1205531,
@@ -3083,7 +3075,7 @@
       ],
       "posted_at": "2026-12-11T10:50:55",
       "first_seen_at": "2026-12-11T21:42:56.504678",
-      "last_seen_at": "2026-12-29T20:28:58.754884"
+      "last_seen_at": "2026-12-30T20:26:50.629872"
     },
     {
       "id": 1203582,
@@ -3144,7 +3136,7 @@
       ],
       "posted_at": "2026-12-11T02:14:20",
       "first_seen_at": "2026-12-11T13:00:57.559904",
-      "last_seen_at": "2026-12-29T19:45:03.519993"
+      "last_seen_at": "2026-12-30T19:33:42.571222"
     },
     {
       "id": 1205038,
@@ -3203,7 +3195,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T20:49:14.091576",
-      "last_seen_at": "2026-12-29T19:55:01.140820"
+      "last_seen_at": "2026-12-30T20:56:42.225981"
     },
     {
       "id": 1204324,
@@ -3259,7 +3251,7 @@
       ],
       "posted_at": "2026-12-10T16:00:00",
       "first_seen_at": "2026-12-11T19:37:32.818886",
-      "last_seen_at": "2026-12-29T19:33:06.582226"
+      "last_seen_at": "2026-12-30T19:29:43.910189"
     },
     {
       "id": 1203580,
@@ -3318,7 +3310,7 @@
       ],
       "posted_at": "2026-12-10T06:43:30",
       "first_seen_at": "2026-12-11T12:51:56.857661",
-      "last_seen_at": "2026-12-29T19:49:09.891514"
+      "last_seen_at": "2026-12-30T19:35:03.107205"
     },
     {
       "id": 1202495,
@@ -3376,7 +3368,7 @@
       ],
       "posted_at": "2026-12-10T03:19:40",
       "first_seen_at": "2026-12-10T20:37:14.791831",
-      "last_seen_at": "2026-12-29T20:49:05.435255"
+      "last_seen_at": "2026-12-30T21:05:11.881025"
     },
     {
       "id": 1203024,
@@ -3438,7 +3430,7 @@
       ],
       "posted_at": "2026-12-10T00:31:48",
       "first_seen_at": "2026-12-10T21:13:07.881277",
-      "last_seen_at": "2026-12-29T21:03:17.293160"
+      "last_seen_at": "2026-12-30T20:54:59.703675"
     },
     {
       "id": 1203060,
@@ -3507,7 +3499,7 @@
       ],
       "posted_at": "2026-12-09T16:00:00",
       "first_seen_at": "2026-12-10T21:30:57.927676",
-      "last_seen_at": "2026-12-29T19:55:01.140820"
+      "last_seen_at": "2026-12-30T20:56:42.225981"
     },
     {
       "id": 1201091,
@@ -3568,7 +3560,7 @@
       ],
       "posted_at": "2026-12-09T07:32:36",
       "first_seen_at": "2026-12-09T21:23:00.664410",
-      "last_seen_at": "2026-12-29T20:58:50.528215"
+      "last_seen_at": "2026-12-30T20:45:09.867451"
     },
     {
       "id": 1199379,
@@ -3621,7 +3613,7 @@
       ],
       "posted_at": "2026-12-09T07:31:58",
       "first_seen_at": "2026-12-09T19:32:11.472543",
-      "last_seen_at": "2026-12-29T19:27:41.722273"
+      "last_seen_at": "2026-12-30T19:25:41.197339"
     },
     {
       "id": 1199303,
@@ -3674,7 +3666,7 @@
       ],
       "posted_at": "2026-12-09T07:31:58",
       "first_seen_at": "2026-12-09T19:30:13.529472",
-      "last_seen_at": "2026-12-29T19:28:19.271144"
+      "last_seen_at": "2026-12-30T19:26:21.033432"
     },
     {
       "id": 1199248,
@@ -3726,7 +3718,7 @@
       ],
       "posted_at": "2026-12-09T07:31:58",
       "first_seen_at": "2026-12-09T19:28:53.481769",
-      "last_seen_at": "2026-12-29T19:23:07.570146"
+      "last_seen_at": "2026-12-30T19:23:06.747472"
     },
     {
       "id": 1197355,
@@ -3782,68 +3774,7 @@
       ],
       "posted_at": "2026-12-08T07:52:57",
       "first_seen_at": "2026-12-08T19:47:36.871652",
-      "last_seen_at": "2026-12-29T20:41:02.494882"
-    },
-    {
-      "id": 1197415,
-      "title": "泊车感知-数据实习生",
-      "company": "德赛西威",
-      "brand": "德赛西威",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1DEI2N3oN0sI4C5xZC2uFNmY.png",
-      "company_tags": [
-        "listed"
-      ],
-      "url": "https://yesv-desaysv.jobs.feishu.cn/884400/position/7716836928586402074/detail",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据治理",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "汽车"
-      ],
-      "majors": [
-        "数学类",
-        "通信工程",
-        "自动化",
-        "计算机类"
-      ],
-      "graduation_requirement": "本科及以上在读",
-      "major_requirement": "计算机、通信、自动化、数学等相关领域专业，本科及以上在读",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Python",
-        "C++",
-        "Linux常用操作命令",
-        "视觉、激光等常用车载传感器工作原理",
-        "常用视觉感知模型",
-        "vibecoding"
-      ],
-      "posted_at": "2026-12-08T00:53:08.836000",
-      "first_seen_at": "2026-12-08T19:52:54.794244",
-      "last_seen_at": "2026-12-27T19:39:31.384526"
+      "last_seen_at": "2026-12-30T20:48:53.499654"
     },
     {
       "id": 1198548,
@@ -3904,7 +3835,7 @@
       ],
       "posted_at": "2026-12-07T18:34:46",
       "first_seen_at": "2026-12-08T21:09:58.582119",
-      "last_seen_at": "2026-12-29T21:06:23.421372"
+      "last_seen_at": "2026-12-30T20:55:17.428141"
     },
     {
       "id": 1198503,
@@ -3965,7 +3896,7 @@
       ],
       "posted_at": "2026-12-07T18:34:46",
       "first_seen_at": "2026-12-08T21:01:39.175527",
-      "last_seen_at": "2026-12-29T21:03:17.293160"
+      "last_seen_at": "2026-12-30T20:54:59.703675"
     },
     {
       "id": 1195450,
@@ -4078,7 +4009,7 @@
       ],
       "posted_at": "2026-12-06T16:00:00",
       "first_seen_at": "2026-12-07T20:21:58.096502",
-      "last_seen_at": "2026-12-29T20:26:57.312187"
+      "last_seen_at": "2026-12-30T20:08:23.193399"
     },
     {
       "id": 1209771,
@@ -4120,7 +4051,7 @@
       "skills": [],
       "posted_at": "2026-12-04T07:07:39",
       "first_seen_at": "2026-12-15T20:15:25.769106",
-      "last_seen_at": "2026-12-29T19:56:53.545955"
+      "last_seen_at": "2026-12-30T19:57:23.258620"
     },
     {
       "id": 1193356,
@@ -4255,7 +4186,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:58:36.363920",
-      "last_seen_at": "2026-12-29T20:55:17.078827"
+      "last_seen_at": "2026-12-30T21:16:24.471317"
     },
     {
       "id": 1192741,
@@ -4313,7 +4244,7 @@
       ],
       "posted_at": "2026-12-03T16:00:00",
       "first_seen_at": "2026-12-04T20:25:26.145448",
-      "last_seen_at": "2026-12-29T20:45:08.029599"
+      "last_seen_at": "2026-12-30T21:04:33.230334"
     },
     {
       "id": 1184852,
@@ -4377,260 +4308,7 @@
       ],
       "posted_at": "2026-12-02T19:11:44.828000",
       "first_seen_at": "2026-12-03T16:11:38.968709",
-      "last_seen_at": "2026-12-29T19:30:54.362034"
-    },
-    {
-      "id": 1189445,
-      "title": "数据科学实习生",
-      "company": "小红书",
-      "brand": "小红书",
-      "company_logo_url": null,
-      "company_tags": [
-        "unicorn"
-      ],
-      "url": "https://job.xiaohongshu.com/campus/position/23276",
-      "status": "open",
-      "cities": [
-        "上海"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "上海",
-          "city": "上海"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据分析师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "经济学",
-        "数学类",
-        "统计学类",
-        "数据科学",
-        "计算机类"
-      ],
-      "graduation_requirement": "2028 届及以后，数学、统计、计算机、经济学、运筹等理科专业优先",
-      "major_requirement": "2028 届及以后，数学、统计、计算机、经济学、运筹等理科专业优先",
-      "major_status": "unknown",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [
-        2028
-      ],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SQL",
-        "Python",
-        "数据处理与分析",
-        "统计学基础",
-        "假设检验",
-        "回归"
-      ],
-      "posted_at": "2026-12-01T16:00:00",
-      "first_seen_at": "2026-12-03T18:13:51.769143",
-      "last_seen_at": "2026-12-29T19:55:01.140820"
-    },
-    {
-      "id": 1189981,
-      "title": "数据采集实习工程师（爬虫方向）",
-      "company": "阶跃星辰",
-      "brand": "阶跃星辰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vIH9J40qOzB3wcY0s2OrKEs.png",
-      "company_tags": [
-        "unicorn",
-        "ai_startup"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/step/94905#/job/210226ee-af99-43fb-9cf5-a3535a67aa6a",
-      "status": "open",
-      "cities": [],
-      "locations": [],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "爬虫工程师",
-      "education_min": null,
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "计算机、软件工程、数据相关专业，或具备相应项目实践经验",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Python",
-        "代码调试和问题定位能力",
-        "常用 HTTP 请求与 HTML 解析工具，如 Requests、HTTPX、BeautifulSoup、lxml 或同类工具",
-        "HTTP/HTTPS、Cookie/Session、重定向、代理及 TLS 证书等基础知识",
-        "浏览器自动化实践",
-        "Selenium、Playwright 或同类工具",
-        "页面导航、加载等待、浏览器上下文管理及资源清理",
-        "超时、限速、有限重试等常见采集处理机制"
-      ],
-      "posted_at": "2026-12-01T11:40:41",
-      "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-29T19:56:53.545955"
-    },
-    {
-      "id": 1189987,
-      "title": "数据开发实习生（爬虫方向）",
-      "company": "阶跃星辰",
-      "brand": "阶跃星辰",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/vIH9J40qOzB3wcY0s2OrKEs.png",
-      "company_tags": [
-        "unicorn",
-        "ai_startup"
-      ],
-      "url": "https://app.mokahr.com/campus-recruitment/step/94905#/job/55925a54-4150-4399-8e93-439a8f5e13b4",
-      "status": "open",
-      "cities": [
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "爬虫工程师",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "数学类",
-        "统计学类",
-        "计算机类",
-        "软件工程"
-      ],
-      "graduation_requirement": "计算机、软件工程、数学、统计等相关专业，本科及以上在读；",
-      "major_requirement": "计算机、软件工程、数学、统计等相关专业，本科及以上在读；",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "fresh",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "Python / Go / Java 至少一种编程语言",
-        "数据结构知识",
-        "代码调试能力",
-        "SQL",
-        "数据查询、筛选、分组统计和多表关联",
-        "HTTP、HTML 等基础知识",
-        "网页请求、解析和内容提取",
-        "Requests、BeautifulSoup、Scrapy、Playwright",
-        "分页、动态加载、请求失败重试、限速",
-        "数据清洗、去重、字段转换和数据校验",
-        "ETL 的基本流程"
-      ],
-      "posted_at": "2026-12-01T11:38:16",
-      "first_seen_at": "2026-12-03T18:32:46.998313",
-      "last_seen_at": "2026-12-29T19:56:53.545955"
-    },
-    {
-      "id": 1186328,
-      "title": "数仓基建工程师",
-      "company": "深度求索",
-      "brand": "深度求索",
-      "company_logo_url": "https://wcd-image-bucket-prod.oss-cn-zhangjiakou.aliyuncs.com/raw/1KoRnU3l4i3zd6ts92puGin.png",
-      "company_tags": [
-        "unicorn",
-        "ai_startup"
-      ],
-      "url": "https://app.mokahr.com/social-recruitment/high-flyer/140576#/job/4f3ce350-7994-4491-82cb-5c00354dddf0",
-      "status": "open",
-      "cities": [
-        "杭州",
-        "北京"
-      ],
-      "locations": [
-        {
-          "country": "CN",
-          "province": "浙江",
-          "city": "杭州"
-        },
-        {
-          "country": "CN",
-          "province": "北京",
-          "city": "北京"
-        }
-      ],
-      "recruit_type": "intern",
-      "category": "技术",
-      "subcategory": "数据",
-      "category_l3": "数据仓库",
-      "education_min": "bachelor",
-      "years_min": null,
-      "years_max": null,
-      "industries": [
-        "互联网/软件"
-      ],
-      "majors": [
-        "计算机类"
-      ],
-      "graduation_requirement": null,
-      "major_requirement": "本科及以上学历，计算机或相关专业，有数据工程 / 数据湖 / 数据引擎 / 控制面 / 管控面等相关经验。",
-      "major_status": "required",
-      "overseas_students": null,
-      "experience_level": "unknown",
-      "experience_requirement": null,
-      "graduation_years": [],
-      "accepts_fresh_grad": true,
-      "deadline": null,
-      "internship": null,
-      "salary_min": null,
-      "salary_max": null,
-      "skills": [
-        "SQL",
-        "Python / Rust / Golang / C / C++",
-        "Spark、Flink 等离线框架任务的开发与日常调优",
-        "线上任务排错",
-        "Kafka 等消息队列",
-        "ClickHouse / DuckDB / StarRocks / Doris / TiFlash 等 OLAP 引擎",
-        "Iceberg 等数据湖技术",
-        "Parquet / Arrow / Lance 等数据格式的原理与应用",
-        "数据中间件、数据库的 SRE、调度、控制面、管控面建设"
-      ],
-      "posted_at": "2026-12-01T05:28:13",
-      "first_seen_at": "2026-12-03T16:43:51.620695",
-      "last_seen_at": "2026-12-29T19:03:00.731908"
+      "last_seen_at": "2026-12-30T19:16:41.243905"
     }
   ]
 }
