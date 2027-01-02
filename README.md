@@ -1,8 +1,8 @@
 # 2027 数据实习岗位清单（每日更新）· 锦鲤求职
 
-最近 30 天企业官网新发布的数据方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **69** 个，每天自动更新。
+最近 30 天企业官网新发布的数据方向的实习岗位，兼顾 2026 届春招补录与 2027 届实习，共 **67** 个，每天自动更新。
 
-最近更新：**2027-01-01**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
+最近更新：**2027-01-02**（北京时间）｜⭐ 欢迎点击右上角 **Star / Watch** 收藏追更，不错过每日新增官网校招与实习岗位。
 
 ---
 
@@ -16,7 +16,7 @@
   </a>
 </p>
 
-<p>本页仅展示最新 <b>69</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/data.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_data_internship">锦鲤求职 · 数据实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
+<p>本页仅展示最新 <b>67</b> 条。前往 <b><a href="https://jinliqiuzhi.com/jobs/directions/intern/data.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_data_internship">锦鲤求职 · 数据实习全量岗位</a></b> 按城市、学历、薪资筛选全量在招岗位：</p>
 
 <p>
   <a href="https://jinliqiuzhi.com/jobs/directions/intern/data.html?utm_source=github&utm_medium=readme_site&utm_campaign=2027_data_internship">
@@ -31,8 +31,8 @@
 ## 目录
 
 - [数据分析师](#数据分析师)（38）
-- [数据治理](#数据治理)（12）
-- [数据开发](#数据开发)（10）
+- [数据治理](#数据治理)（11）
+- [数据开发](#数据开发)（9）
 - [数据采集](#数据采集)（5）
 - [ETL工程师](#etl工程师)（2）
 - [数据仓库](#数据仓库)（1）
@@ -96,7 +96,6 @@
 | ↳ | **[文博数据标注与知识审核实习生](https://jinliqiuzhi.com/jobs/1199379.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | — | 2026-12-09 | — |
 | ↳ | **[文博数据标注与知识审核实习生](https://jinliqiuzhi.com/jobs/1199303.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | — | 2026-12-09 | — |
 | ↳ | **[文博数据标注与知识审核实习生](https://jinliqiuzhi.com/jobs/1199248.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | — | 2026-12-09 | — |
-| **科学智能物质创制中心** | **[大模型数据实习生](https://jinliqiuzhi.com/jobs/1192741.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E6%B2%BB%E7%90%86)** | 合肥 | 2026-12-04 | — |
 
 ## 数据开发
 
@@ -111,7 +110,6 @@
 | **原力灵机** | **[Data Infra 实习生](https://jinliqiuzhi.com/jobs/1208621.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91)** | 北京 | 2026-12-15 | — |
 | **智谱AI** | **[数据Infra实习](https://jinliqiuzhi.com/jobs/1205531.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91)** | — | 2026-12-11 | — |
 | **星尘智能** | **[AI Infra实习生](https://jinliqiuzhi.com/jobs/1197355.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91)** | — | 2026-12-08 | — |
-| **上海人工智能实验室** | **[【实习】AI 数据分析实习生-数据平台中心](https://jinliqiuzhi.com/jobs/1193209.html?utm_source=github&utm_medium=joblist&utm_campaign=2027_data_internship&utm_content=%E6%95%B0%E6%8D%AE%E5%BC%80%E5%8F%91)** | 上海 | 2026-12-04 | — |
 
 ## 数据采集
 
